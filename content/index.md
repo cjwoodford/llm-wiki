@@ -23,12 +23,24 @@ Welcome to **Cognos**, a centralized knowledge graph synthesizing the philosophy
 | Metric | Count | Status |
 | :--- | :--- | :--- |
 | **Thematic Concepts** | 57 | 🟢 Fully Linked (5-Part Standard Schema) |
-| **Key Entities** | 159 | 🟢 Comprehensive Dossiers (Thinkers, Labs, Works) |
+| **Key Entities** | 162 | 🟢 Comprehensive Dossiers (Thinkers, Labs, Works) |
 | **Legal Trackers & Cases** | 5 | 🟢 Active Dockets & Doctrinal Analyses (`wiki/law/`) |
 | **Master Timelines** | 2 | 🟢 Spanning Antiquity (c. 350 BCE) to Frontier AI (2026) |
 | **Archived Primary Sources** | 181 | 🟢 Full YAML Provenance (`sources/archive/`) |
 | **Unread Ingestion Queue** | 0 | 🟢 Clear (`sources/unread/`) |
 | **Web Clippings Queue** | 0 | 🟢 Clear (`Clippings/`) |
+
+---
+
+## 🔄 Recent Activity (2026-11-29)
+
+- **Behavioral / Cybernetic Quadrant & Meaning Alignment Additions**:
+  - **3 New Entity Dossiers Created**:
+    - [[Tristan Harris|Tristan Harris]]: Co-founder & Executive Director of CHT; ex-Google Design Ethicist; co-pioneer of *Time Well Spent*, *The Social Dilemma*, and *The AI Dilemma* ("Second Contact"); framed within the **Behavioral / Cybernetic** quadrant (Interiority & Mind $\times$ Mechanistic & Computational; *"brain as computer"*; Attention Extraction & Cognitive Mismatch).
+    - [[Joe Edelman|Joe Edelman]]: Philosopher, sociologist, and technologist; co-founder of *Time Well Spent* / early CHT and Co-Founder / Principal Investigator of the [[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]; pioneer of **thick models of value**, **Moral Graph Elicitation (MGE)**, **Democratic Fine-Tuning (DFT)**, and **Values-Based Social Choice**.
+    - [[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]: Independent research institute advancing full-stack alignment, Moral Graphs, "values cards," and democratic value elicitation beyond RLHF and Constitutional AI.
+  - **Updated Existing Dossier**:
+    - [[Center for Humane Technology|Center for Humane Technology (CHT)]]: Added explicit **Behavioral / Cybernetic** quadrant framing (*"brain as computer"*, Attention Extraction & Cognitive Mismatch) and cross-linked [[Tristan Harris]], [[Joe Edelman]], and [[Meaning Alignment Institute]].
 
 ---
 
@@ -766,7 +778,10 @@ Welcome to **Cognos**, a centralized knowledge graph synthesizing the philosophy
 - **[[Future of Life Foundation|Future of Life Foundation (FLF)]]** — 501(c)(3) organizational incubator and venture studio (founded 2022 by Anthony Aguirre); builds applied epistemic infrastructure, model truthfulness evaluations, and human coordination tooling (disambiguated from FLI and FHI; often misnamed *"Future for Life Foundation"*).
 - **[[Distributed AI Research Institute|Distributed AI Research Institute (DAIR)]]** — Independent research institute founded by Timnit Gebru; focuses on community-rooted AI, decolonial data sovereignty, Global South labor audits, and TESCREAL critique.
 - **[[AI Now Institute|AI Now Institute]]** — Leading policy and legal think tank founded by Meredith Whittaker and Kate Crawford; focuses on Big Tech antitrust, cloud infrastructure cartels, biometric moratoria, and FTC competition policy.
-- **[[Center for Humane Technology|Center for Humane Technology (CHT)]]** — Advocacy NGO founded by Tristan Harris, Aza Raskin, and Randima Fernando; focuses on the attention economy, evolutionary mismatch, and generative AI as "Second Contact".
+- **[[Center for Humane Technology|Center for Humane Technology (CHT)]]** — Advocacy NGO founded by [[Tristan Harris]], Aza Raskin, and Randima Fernando; Behavioral / Cybernetic quadrant (*"brain as computer"*, attention extraction, cognitive mismatch, and generative AI as "Second Contact").
+- **[[Tristan Harris|Tristan Harris]]** — Co-founder and Executive Director of CHT; ex-Google Design Ethicist; co-pioneer of *Time Well Spent*, *The Social Dilemma*, and *The AI Dilemma*.
+- **[[Joe Edelman|Joe Edelman]]** — Philosopher, sociologist, and co-founder of *Time Well Spent* / early CHT and the [[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]; architect of thick models of value, Moral Graph Elicitation, and Values-Based Social Choice.
+- **[[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]** — Independent research institute led by [[Joe Edelman]] developing Moral Graphs, Democratic Fine-Tuning, and full-stack alignment beyond RLHF and Constitutional AI.
 - **[[Better Offline|Better Offline]]** — Investigative tech podcast hosted by Ed Zitron; landmark 2026 episode with Becker & Newport dissecting Extropian roots and doom trolling.
 - **[[METR|METR]]** — Model Evaluation and Threat Research; frontier dangerous capability evaluations and agent breakout investigations.
 - **[[Redwood Research|Redwood Research]]** — AI alignment, control mechanisms, and adversarial safety research.

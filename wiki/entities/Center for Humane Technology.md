@@ -16,7 +16,7 @@ aliases:
 
 # Center for Humane Technology
 
-The **Center for Humane Technology (CHT)** is an independent non-profit organization founded in 2018 by Tristan Harris, Aza Raskin, and Randima Fernando (growing out of the *Time Well Spent* movement), dedicated to realigning technology with human nature, agency, and democratic health.
+The **Center for Humane Technology (CHT)** is an independent non-profit organization founded in 2018 by [[Tristan Harris]], Aza Raskin, and Randima Fernando (growing out of the *Time Well Spent* movement co-pioneered by [[Tristan Harris]] and [[Joe Edelman]]), dedicated to realigning technology with human nature, agency, and democratic health.
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
@@ -58,12 +58,14 @@ The **Center for Humane Technology (CHT)** is an independent non-profit organiza
 
 ---
 
-## 🧭 Ecosystem Role & Distinctions: CHT vs. DAIR vs. AI Now
+## 🧭 Ecosystem Role & Quadrant Positioning
 
-Within the landscape of critical technology organizations, CHT represents an insider design and psychological critique, distinct from structural political-economy and decolonial institutions:
-- **[[Center for Humane Technology|Center for Humane Technology (CHT)]]**: Focuses on the *attention economy, persuasive design, evolutionary mismatch, and psychological vulnerability*. Its leadership emerges from Silicon Valley product teams seeking to realign interface architecture with human biology.
-- **[[Distributed AI Research Institute|Distributed AI Research Institute (DAIR)]]**: Founded by [[Timnit Gebru]], DAIR focuses on *intersectional bias, decolonial alternatives, labor exploitation of Global South data workers, and dismantling [[TESCREAL and The Merge|TESCREAL]] AGI hype*.
-- **[[AI Now Institute|AI Now Institute]]**: Founded by [[Meredith Whittaker]] and [[Kate Crawford]], AI Now focuses on *antitrust, hyperscaler cloud cartels, competition enforcement, and state regulatory power (FTC/DOJ)*.
+Within the broader landscape of AI and technology critique, CHT occupies the **Behavioral / Cybernetic** quadrant (**Interiority & Mind** $\times$ **Mechanistic & Computational**):
+- **Core Metaphor & Focus (*"Brain as Computer"* / Attention Extraction & Cognitive Mismatch)**: CHT treats human cognition largely through an evolutionary, cybernetic, and information-processing lens—arguing that persuasive interfaces and AI exploit hard-wired attentional and cognitive vulnerabilities ("race to the bottom of the brainstem").
+- **[[Center for Humane Technology|Center for Humane Technology (CHT)]]**: Focuses on the *attention economy, persuasive design, cognitive/evolutionary mismatch, and psychological vulnerability*. Its leadership emerges from Silicon Valley product teams seeking to realign interface architecture with human biology.
+- **[[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]**: Founded by early *Time Well Spent* co-pioneer [[Joe Edelman]], MAI pivots from diagnosing attention extraction to building **thick models of value**, **Moral Graphs**, and **Democratic Fine-Tuning** to align AI and institutions with lived human meaning.
+- **[[Distributed AI Research Institute|Distributed AI Research Institute (DAIR)]]**: Founded by [[Timnit Gebru]], DAIR focuses on *intersectional bias, decolonial alternatives, labor exploitation of Global South data workers, and dismantling [[TESCREAL and The Merge|TESCREAL]] AGI hype* (Secular / Structural).
+- **[[AI Now Institute|AI Now Institute]]**: Founded by [[Meredith Whittaker]] and [[Kate Crawford]], AI Now focuses on *antitrust, hyperscaler cloud cartels, competition enforcement, and state regulatory power (FTC/DOJ)* (Secular / Structural).
 
 ---
 
@@ -78,6 +80,9 @@ Within the landscape of critical technology organizations, CHT represents an ins
   - [[The California Ideology|The California Ideology & Silicon Valley Hegemony]]
   - [[The Epistemology of Evasion and AI Legal Strategy|The Epistemology of Evasion & AI Legal Strategy]]
 - **Entities**:
+  - [[Tristan Harris|Tristan Harris]]
+  - [[Joe Edelman|Joe Edelman]]
+  - [[Meaning Alignment Institute|Meaning Alignment Institute (MAI)]]
   - [[Distributed AI Research Institute|Distributed AI Research Institute (DAIR)]]
   - [[AI Now Institute|AI Now Institute]]
   - [[Timnit Gebru|Timnit Gebru]]
