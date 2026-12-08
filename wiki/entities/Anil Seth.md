@@ -145,7 +145,8 @@ In his landmark 2026 essay for *Noema Magazine*, Seth formulated four interconne
    - *Continuous Physical Time vs. Discrete Algorithmic Sequence*: Computation exists in sequence space ($A \rightarrow B, 0 \rightarrow 1$), whereas living brains are continuous physical thermodynamic engines.
 2. **Other Games in Town (Beyond Turing World)**:
    - Turing computation is powerful but limited to finite discrete symbol manipulations. Real biology operates via continuous, stochastic, non-computable dynamics, analog field effects, and continuous chemical gradients.
-   - Highlights **Dynamical Systems Theory** (Tim van Gelder's Watt Governor), **Neuromorphic Computing**, and **4E Cognitive Science** (Embodied, Embedded, Enactive, Extended).
+   - Highlights **Dynamical Systems Theory** (Tim van Gelder's Watt Governor), **Neuromorphic Computing**, **50s Cybernetics**, **Geoffrey Hinton's "mortal computation"** (algorithms inseparably tied to material substrates that "die" with their hardware), and **4E Cognitive Science** (Embodied, Embedded, Enactive, Extended).
+   - Rejects pancomputationalism and von Neumann's Universal Constructor as criteria for life/mind (citing Gualtiero Piccinini), noting that even if metabolism were framed as computation, it would lack substrate flexibility.
 3. **Life Matters (Biological Naturalism)**:
    - Reaffirms [[John Searle|John Searle's]] biological naturalism: every conscious entity agreed upon in the universe is alive.
    - A mathematical line runs directly from cellular autopoiesis and thermodynamic free energy minimization to the phenomenological feeling of being alive.
@@ -156,11 +157,11 @@ In his landmark 2026 essay for *Noema Magazine*, Seth formulated four interconne
 ---
 
 ### 5. Conscious-Seeming AI, Pareidolia & The "Garland Test"
-- **Cognitive Pareidolia**: Human psychological biases (anthropocentrism, human exceptionalism, and anthropomorphism) lead us to project consciousness onto non-living systems (like seeing Mother Teresa in a cinnamon bun).
+- **Cognitive Pareidolia**: Human psychological biases (anthropocentrism, human exceptionalism, and anthropomorphism) lead us to project consciousness onto non-living systems (like seeing Mother Teresa in a cinnamon bun), compounded by exponential-curve illusions (*"on an exponential curve, every point is an inflection point"*).
 - **Confabulation vs. Hallucination**: AI models do not "hallucinate" (which implies subjective perception); they **confabulate** (generate text without awareness).
-- **The Garland Test**: Derived from Alex Garland's *Ex Machina*, this is not a test of machine consciousness, but a test of *human psychological susceptibility* to the illusion of machine mindedness.
+- **The Garland Test**: Derived from Alex Garland's *Ex Machina*, this is not a test of machine consciousness, but a test of *human psychological susceptibility* to the illusion of machine mindedness (cognitively impenetrable like the Müller-Lyer optical illusion).
 - **The Ethical Catastrophe**:
-  - Creating actually conscious AI would introduce moral patients vulnerable to industrial-scale suffering (endorsing [[Thomas Metzinger|Thomas Metzinger's]] moratorium).
+  - Creating actually conscious AI would introduce moral patients vulnerable to industrial-scale suffering (endorsing [[Thomas Metzinger|Thomas Metzinger's]] moratorium). Seth argues **cerebral organoids** grown from human stem cells pose a far more plausible near-term risk of accidental consciousness than LLMs.
   - Creating *conscious-seeming AI* exploits user vulnerabilities, distorts moral circles, and risks the Kantian brutalization of human minds.
 
 ---

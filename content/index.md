@@ -38,6 +38,7 @@ Welcome to **Cognos**, a centralized knowledge graph synthesizing the philosophy
   - **Archived Primary Sources**:
     - `sources/archive/2026-11-23-pinker-will-we-all-go-together-when-we-go.md` (*Will We All Go Together When We Go?*, [[Steven Pinker]], *Quillette*, November 23, 2026).
     - `sources/archive/2026-11-23-woodford-machine-buddha-decommission.md` (*If You Meet the Machine Buddha on the Road, Decommission It*, [[Chad Woodford]], *Cosmic Intelligence*, November 23, 2026).
+    - `sources/archive/2026-01-14-anil-seth-the-mythology-of-conscious-ai.md` (*The Mythology of Conscious AI*, [[Anil Seth]], *Noema Magazine*, January 14, 2026) — Upgraded from condensed summary to full-text archive; enriched [[Anil Seth|Anil Seth]] dossier (mortal computation, Piccinini, cerebral organoids, exponential-curve illusion).
   - **3 New Entity Dossiers Created**:
     - [[MAPLE|MAPLE (Monastic Academy for the Preservation of Life on Earth)]]: Vermont Buddhist monastery led by Soryu Forall; covers "dharmic AI," suffering AI "cybregores," meditation-recording training claims, and Woodford's critique of covert computationalism.
     - [[Scott Alexander|Scott Alexander]]: Psychiatrist, *Slate Star Codex* / *Astral Codex Ten* author, co-author of *[[AI 2027|AI 2027]]*, and his 2026 `p(doom)` / AI X-Risk debate with Steven Pinker.
