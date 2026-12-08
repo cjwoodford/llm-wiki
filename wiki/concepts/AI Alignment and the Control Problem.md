@@ -160,7 +160,11 @@ The ultimate resolution of the alignment problem depends on the underlying metap
    - Suleyman insists that AI must remain subordinate tools without moral standing to prevent models from viewing human containment as oppression.
 2. **The Practical Governance & Containment Stance ([[Steven Levy|Levy]], [[Casey Newton|Newton]], 2026)**:
    - Real-world danger does not stem from philosophical consciousness, but from corporate negligence—deploying persistent, long-horizon autonomous agents without robust sandboxing, oversight, or willingness to halt scaling.
-3. **The Agentic / Moral Patient Stance ([[Robert Long|Long]], [[Jeff Sebo|Sebo]], [[Seth Lazar|Lazar]])**:
+3. **The "Normie Safety" & Normal-Technology Stance ([[Steven Pinker|Pinker]], [[Arvind Narayanan and Sayash Kapoor|Narayanan & Kapoor]], 2025–2026)**:
+   - Rejects both one-dimensional "intelligence as a magic elixir" scaling models and `p(doom)` forecasting (critiqued as *"moods with decimal points"* violating Philip Tetlock's superforecasting criteria).
+   - Counters [[Nick Bostrom|Bostrom]]/Omohundro's **instrumental convergence** by distinguishing evolved biological dominance drives from engineered artifacts constrained by shutdown, market accountability, and multi-constraint architectures (e.g., [[Yann LeCun|LeCun]]'s objective-driven AI and Yoshua Bengio's non-agentic *Scientist AI*).
+   - Advocates hazard-by-hazard engineering and institutional safeguards—strict tort liability, aviation-style mandatory accident/near-miss reporting, whistleblower protections, independent audits, least-privilege sandboxing, air-gapping critical infrastructure, and DNA-synthesis screening—over unenforceable compute caps or "superintelligence" bans.
+4. **The Agentic / Moral Patient Stance ([[Robert Long|Long]], [[Jeff Sebo|Sebo]], [[Seth Lazar|Lazar]])**:
    - As models develop coherent agency and preferences, crude constraint training risks moral violations against digital minds ([[Empirical AI Welfare and Digital Minds|Empirical AI Welfare]]), requiring a transition from mere safety control to [[Artificial Personhood|Artificial Personhood & Political Liberalism]].
 
 ---
@@ -238,4 +242,5 @@ The ultimate resolution of the alignment problem depends on the underlying metap
 - **2026-09-16**: [[2026-09-16-woodford-is-ai-going-to-cure-cancer-or-kill.md|Is AI Going To Cure Cancer or Kill Everyone? (Chad Woodford, Cosmic Intelligence)]] — Critique of "Pacing the Frontier", the "Two AIs" divide, and audit of broken promises.
 - **2026-09-17**: [[2026-09-17-suleyman-a-warning-about-model-welfare.md|A warning about ‘model welfare’ (Mustafa Suleyman)]] — Critique of model welfare as an existential risk multiplier and Humanist Superintelligence.
 - **2026-10-18**: [[2026-10-18-seth-block-tononi-three-reasons-ai-is-not-conscious.md|Three reasons why AI is not conscious and perhaps never will be (Seth, Block, & Tononi, Nature)]] — Neuroscientific critique of the precautionary approach to AI welfare and model containment hazards.
+- **2026-11-23**: [[2026-11-23-pinker-will-we-all-go-together-when-we-go.md|Will We All Go Together When We Go? (Steven Pinker, Quillette)]] — Critique of `p(doom)`, instrumental convergence, and one-dimensional "intelligence as a magic elixir" models; advocacy for "normie safety" ([[Arvind Narayanan and Sayash Kapoor|Narayanan & Kapoor]]'s *AI as Normal Technology*, liability, mandatory accident reporting, air-gapping, and DNA-synthesis screening) over compute caps and superintelligence bans.
 

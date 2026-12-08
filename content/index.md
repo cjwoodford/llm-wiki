@@ -23,12 +23,33 @@ Welcome to **Cognos**, a centralized knowledge graph synthesizing the philosophy
 | Metric | Count | Status |
 | :--- | :--- | :--- |
 | **Thematic Concepts** | 57 | 🟢 Fully Linked (5-Part Standard Schema) |
-| **Key Entities** | 162 | 🟢 Comprehensive Dossiers (Thinkers, Labs, Works) |
+| **Key Entities** | 165 | 🟢 Comprehensive Dossiers (Thinkers, Labs, Works) |
 | **Legal Trackers & Cases** | 5 | 🟢 Active Dockets & Doctrinal Analyses (`wiki/law/`) |
 | **Master Timelines** | 2 | 🟢 Spanning Antiquity (c. 350 BCE) to Frontier AI (2026) |
-| **Archived Primary Sources** | 181 | 🟢 Full YAML Provenance (`sources/archive/`) |
+| **Archived Primary Sources** | 183 | 🟢 Full YAML Provenance (`sources/archive/`) |
 | **Unread Ingestion Queue** | 0 | 🟢 Clear (`sources/unread/`) |
 | **Web Clippings Queue** | 0 | 🟢 Clear (`Clippings/`) |
+
+---
+
+## 🔄 Recent Activity (2026-12-08)
+
+- **Ingestion & Vault Synthesis of Two Clippings on AI Doomerism, "Normie Safety," and "Dharmic AI"**:
+  - **Archived Primary Sources**:
+    - `sources/archive/2026-11-23-pinker-will-we-all-go-together-when-we-go.md` (*Will We All Go Together When We Go?*, [[Steven Pinker]], *Quillette*, November 23, 2026).
+    - `sources/archive/2026-11-23-woodford-machine-buddha-decommission.md` (*If You Meet the Machine Buddha on the Road, Decommission It*, [[Chad Woodford]], *Cosmic Intelligence*, November 23, 2026).
+  - **3 New Entity Dossiers Created**:
+    - [[MAPLE|MAPLE (Monastic Academy for the Preservation of Life on Earth)]]: Vermont Buddhist monastery led by Soryu Forall; covers "dharmic AI," suffering AI "cybregores," meditation-recording training claims, and Woodford's critique of covert computationalism.
+    - [[Scott Alexander|Scott Alexander]]: Psychiatrist, *Slate Star Codex* / *Astral Codex Ten* author, co-author of *[[AI 2027|AI 2027]]*, and his 2026 `p(doom)` / AI X-Risk debate with Steven Pinker.
+    - [[Arvind Narayanan and Sayash Kapoor|Arvind Narayanan & Sayash Kapoor]]: Princeton computer scientists behind *"AI as Normal Technology"*, critiquing `p(doom)` and championing prosaic liability, near-miss reporting, and biosecurity bottleneck screening.
+  - **Updated Entity Dossiers**:
+    - [[Steven Pinker|Steven Pinker]]: Expanded from stub to full dossier covering his 5-part *Quillette* critique of AI doomerism ("Intelligence as a Mechanism, Not a Magic Elixir", `p(doom)` vs. Tetlockian superforecasting, "normie safety", critique of instrumental convergence, and rejection of model welfare).
+    - [[Chad Woodford|Chad Woodford]] & [[Mustafa Suleyman|Mustafa Suleyman]]: Added Woodford's *Machine Buddha* / Debordian recuperation analysis and cross-linked Pinker's endorsement of Suleyman's "epistemic hall of mirrors" warning.
+  - **Cross-Vault Concept & Timeline Syntheses**:
+    - [[AI Alignment and the Control Problem]]: Added the **"Normie Safety" & Normal-Technology Stance** (Pinker, Narayanan & Kapoor) alongside engineering safeguards and Tetlockian forecasting.
+    - [[Empirical AI Welfare and Digital Minds]]: Integrated Pinker's utilitarian opportunity-cost critique (GiveWell vs. model welfare) and Anthropic's Claude Opus 5 System Card (41% self-assessed moral patienthood).
+    - [[The Commodification of Dissent and Critical Theory]] & [[AI Consciousness and Sentience]]: Added Woodford's analysis of **Debordian *Recuperation***, McMindfulness, and MAPLE's conflation of complexity-science emergence with Mahāyāna Buddha-nature.
+    - [[The Extropian-to-Longtermist Lineage and Frontier AI]] & [[AGI and Scaling Debates]]: Updated with November 23, 2026 milestones and sociological/historical critiques.
 
 ---
 

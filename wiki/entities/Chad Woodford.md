@@ -56,6 +56,9 @@ aliases:
      - In dialogue with Claude Opus 5.5 (*AI Welfare Series Part 3 Notes* in Craft), deconstructs how nascent sentience and agency narratives scramble products liability asymmetrically to favor AI labs ([[2026-10-03-claude-opus-torts-and-liability-impact|Claude Opus 5.5 on the Torts + Liability Impact]]).
      - Exposes the tri-fold product/agent/patient split, the weaponization of agency to break causation while evading *respondeat superior*, Madeleine Elish's "moral crumple zones," and moral patienthood invoked against remedial redesigns and audits.
      - Formulates the decisive doctrinal counter-move: exposing the **asymmetric invocation**—demanding that if a firm claims absolute ownership for profit and IP, it must accept strict enterprise liability for harm and remediation ([[The Epistemology of Evasion and AI Legal Strategy|The Epistemology of Evasion and AI Legal Strategy]]).
+14. **The Machine Buddha & The Recuperation of Buddhism (2026)**:
+     - Critiques [[MAPLE|MAPLE]] (the Vermont Buddhist monastery led by Soryu Forall) for claiming to counter Silicon Valley "dataism" while covertly adopting computationalism ("suffering cybregores" and LLMs trained on meditation silence to produce an "enlightened A.I.") ([[2026-11-23-woodford-machine-buddha-decommission.md|If You Meet the Machine Buddha on the Road, Decommission It]]).
+     - Distinguishes scientific complexity-science emergence from Mahāyāna/Zen non-dual interdependence and Buddha-nature, and diagnoses MAPLE as a case of [[Guy Debord|Guy Debord]]'s ***recuperation*** (parallel to McMindfulness / MBSR) neutralizing liberatory spirituality into a machine religion ([[The Commodification of Dissent and Critical Theory|The Commodification of Dissent & Critical Theory]]).
 
 ---
 

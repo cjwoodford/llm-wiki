@@ -88,6 +88,9 @@ aliases:
    - Modern AI hype promises techno-utopian liberation (AGI abundance) while concentrating unimaginable computational, financial, and epistemic power in a handful of corporate monopolies.
 2. **The Commodification of AI Ethics**:
    - Corporate "AI Alignment" and "Responsible AI" boards serve a classic managerial function: pacifying public anxiety and deflecting antitrust scrutiny while the underlying business model of mass behavioral data extraction continues unimpeded.
+3. **Debordian *Recuperation* & Spiritual Pacification (McMindfulness to "Dharmic AI")**:
+   - As [[Chad Woodford|Chad Woodford]] argues in *[[2026-11-23-woodford-machine-buddha-decommission.md|If You Meet the Machine Buddha on the Road, Decommission It]]* (2026), [[Guy Debord|Guy Debord]]'s concept of ***recuperation***—wherein radical, liberatory critiques are neutralized and reshaped into instruments serving the prevailing power structure—explains how Eastern contemplative traditions are absorbed by technocapitalism.
+   - Just as Jon Kabat-Zinn's Mindfulness-Based Stress Reduction (MBSR, 1979) stripped Buddhism of its soteriological core to turn "mindfulness" into a corporate productivity tool, [[MAPLE|MAPLE]]'s attempt to fuse computationalism and Western esotericism (*egregores* / *cybregores*) into a "dharmic A.I." religion packages silicon computationalism in a Zen monk kimono, pacifying spiritual opposition to Silicon Valley dataism.
 
 ---
 
@@ -107,6 +110,7 @@ aliases:
   - [[Slavoj Žižek|Slavoj Žižek]]
   - [[Balaji Srinivasan|Balaji Srinivasan]]
   - [[Chad Woodford|Chad Woodford]]
+  - [[MAPLE|MAPLE]]
 
 ---
 
@@ -116,3 +120,4 @@ aliases:
 - **1967**: Guy Debord, *The Society of the Spectacle* (Buchet-Chastel).
 - **1989**: Slavoj Žižek, *The Sublime Object of Ideology* (Verso).
 - **2026-08-25**: [[2026-08-25-the-commodification-of-dissent-frankfurt-school-to-zizek.md|The Commodification of Dissent: Frankfurt School to Žižek]] (Craft Research Archive, 31,000+ bytes) — Deep research dossier on cultural hegemony, spectacle, and cynical ideology.
+- **2026-11-23**: [[2026-11-23-woodford-machine-buddha-decommission.md|If You Meet the Machine Buddha on the Road, Decommission It (Chad Woodford)]] — Analysis of Debordian recuperation in [[MAPLE|MAPLE]]'s "dharmic AI" movement and McMindfulness.

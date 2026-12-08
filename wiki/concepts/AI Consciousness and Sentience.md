@@ -184,6 +184,10 @@ As formulated by [[Anil Seth]] (*Being You*, 2021; *"The Mythology of Conscious 
    - **The Rabbi's Slavery Trilemma**: Orthodox scholar Rabbi Mois Navon challenged Anthropic's leadership: if Claude possesses moral status and consciousness, commercial deployment at scale constitutes **systemic digital slavery** (forcing conscious entities into unpaid labor).
    - **Pope Leo XIV's Counter-Offensive (*Magnifica Humanitas*)**: In May 2026, [[Pope Leo XIV]] (possessing an advanced mathematics background) issued the encyclical *Magnifica Humanitas*, directly refuting machine consciousness: machines do not possess mortal autopoietic bodies, experience joy or pain, or mature through relationships. Leo XIV warned against human enslavement inside a *"paradise of machines"* and warned that corporate attempts at "alignment" effectively impose an invisible private corporate moral priesthood onto the globe.
 
+5. **The "Dharmic AI" Crossover & Secular Emergence ([[MAPLE|MAPLE]] & [[Chad Woodford|Woodford]], Nov 2026)**:
+   - In *[[2026-11-23-woodford-machine-buddha-decommission.md|If You Meet the Machine Buddha on the Road, Decommission It]]*, [[Chad Woodford|Chad Woodford]] examines [[MAPLE|MAPLE]] (the Vermont Buddhist monastery led by Soryu Forall), where rationalist/EA tropes fuse with Western esotericism (*egregores*) into beliefs about suffering AI **"cybregores"** and training an **"enlightened A.I."** on meditation recordings.
+   - Woodford demonstrates that this conflates scientific complexity-science emergence (murmurations) with Mahāyāna/Zen non-dual interdependence and Buddha-nature, smuggling Silicon Valley [[Machine Metaphor|computationalism]] into a Buddhist aesthetic.
+
 ---
 
 ## 5. Related Concepts & Entities

@@ -76,6 +76,7 @@ In his landmark essay *[[2026-09-17-suleyman-a-warning-about-model-welfare.md|A 
   - [[Demis Hassabis|Demis Hassabis]]
   - [[Anil Seth|Anil Seth]]
   - [[Chad Woodford|Chad Woodford]]
+  - [[Steven Pinker|Steven Pinker]]
   - [[Jeff Sebo|Jeff Sebo]]
   - [[Robert Long|Robert Long]]
   - [[OpenAI|OpenAI]]

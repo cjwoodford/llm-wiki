@@ -223,6 +223,9 @@ As formulated by [[Chad Woodford|Chad Woodford]] in [[The Sincerity Trap and the
   - [[Sam Bankman-Fried|Sam Bankman-Fried]]
   - [[Adam Becker|Adam Becker]]
   - [[Cal Newport|Cal Newport]]
+  - [[Steven Pinker|Steven Pinker]]
+  - [[Scott Alexander|Scott Alexander]]
+  - [[MAPLE|MAPLE]]
   - [[LessWrong|LessWrong]]
   - [[Machine Intelligence Research Institute|MIRI / SIAI]]
   - [[Future of Humanity Institute|Future of Humanity Institute (FHI)]]
@@ -252,3 +255,5 @@ As formulated by [[Chad Woodford|Chad Woodford]] in [[The Sincerity Trap and the
 - **2025**: Adam Becker, *More Everything Forever: How Radical Futurism Stole Our Present and Sold Us a Lie*, Basic Books.
 - **2026-09-18**: *Better Offline: 'From Extropians to Frontier AI'* ([[Adam Becker]] & [[Cal Newport]]) — Traces the historical mutations of the Extropian subculture, MIRI, LessWrong, and the political economy of AI "doom trolling."
 - **2026-09-20**: [[2026-09-20-the-sincerity-trap-and-the-sanctified-bottom-line|The Sincerity Trap: When Dogma Justifies the Shield (Act I: The Supply Side)]] (Chad Woodford) — Analysis of the feedback loop between ideological zealotry and corporate monopoly strategy in frontier AI.
+- **2026-11-23**: [[2026-11-23-pinker-will-we-all-go-together-when-we-go.md|Will We All Go Together When We Go?]] ([[Steven Pinker]]) — Critique of the Extropian/Rationalist/EA lineage, `p(doom)`, 80,000 Hours' 2025 AGI pivot, "successionism" (Sutton, Musk), and [[Norman Cohn|millenarian]] moral hazards.
+- **2026-11-23**: [[2026-11-23-woodford-machine-buddha-decommission.md|If You Meet the Machine Buddha on the Road, Decommission It]] ([[Chad Woodford]]) — Analysis of how Rationalist/EA eschatology and *egregore* esotericism cross-pollinated into [[MAPLE|MAPLE]]'s "dharmic AI" movement.
